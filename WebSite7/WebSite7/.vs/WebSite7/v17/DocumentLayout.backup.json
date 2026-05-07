@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7|c:\\users\\hp\\downloads\\website7\\website7\\website7\\order.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7|solutionrelative:website7\\order.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\website7\\order.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|solutionrelative:website7\\order.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\website7\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|solutionrelative:website7\\home.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\website7\\images\\redvelvet.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|solutionrelative:website7\\images\\redvelvet.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\website7\\images\\chocolate.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|solutionrelative:website7\\images\\chocolate.jpg||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\website7\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|solutionrelative:website7\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\website7\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|solutionrelative:website7\\home.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\website7\\web.sitemap||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|solutionrelative:website7\\web.sitemap||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\website7\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{FAB0C537-7325-3622-3623-454D8F07DCE8}|C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7|solutionrelative:website7\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Home.aspx",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Home.aspx",
+              "RelativeDocumentMoniker": "WebSite7\\Home.aspx",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Home.aspx",
+              "RelativeToolTip": "WebSite7\\Home.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-14T16:30:30.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "chocolate.jpg - Bitmap [736x1308, 24 bit, JPG]",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\images\\chocolate.jpg",
+              "RelativeDocumentMoniker": "WebSite7\\images\\chocolate.jpg",
+              "ToolTip": "C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7\\images\\chocolate.jpg - Bitmap [736x1308, 24 bit, JPG]",
+              "RelativeToolTip": "..\\..\\..\\..\\MOHD\\source\\repos\\WebSite7\\WebSite7\\images\\chocolate.jpg - Bitmap [736x1308, 24 bit, JPG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-14T18:04:34.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Web.config",
+              "RelativeDocumentMoniker": "WebSite7\\Web.config",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Web.config",
+              "RelativeToolTip": "WebSite7\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-04-14T17:21:20.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.aspx",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Order.aspx",
+              "RelativeDocumentMoniker": "WebSite7\\Order.aspx",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Order.aspx",
+              "RelativeToolTip": "WebSite7\\Order.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-14T16:31:16.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Order.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Order.aspx.cs",
+              "RelativeDocumentMoniker": "WebSite7\\Order.aspx.cs",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Order.aspx.cs",
+              "RelativeToolTip": "WebSite7\\Order.aspx.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAuwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:32:08.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "redvelvet.jpg - PNG [258x319, 32 bit, PNG]",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\images\\redvelvet.jpg",
+              "RelativeDocumentMoniker": "WebSite7\\images\\redvelvet.jpg",
+              "ToolTip": "C:\\Users\\MOHD\\source\\repos\\WebSite7\\WebSite7\\images\\redvelvet.jpg - PNG [258x319, 32 bit, PNG]",
+              "RelativeToolTip": "..\\..\\..\\..\\MOHD\\source\\repos\\WebSite7\\WebSite7\\images\\redvelvet.jpg - PNG [258x319, 32 bit, PNG]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2026-04-14T18:19:49.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.sitemap",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Web.sitemap",
+              "RelativeDocumentMoniker": "WebSite7\\Web.sitemap",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Web.sitemap",
+              "RelativeToolTip": "WebSite7\\Web.sitemap",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002838|",
+              "WhenOpened": "2026-04-14T16:46:01.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Home.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Home.aspx.cs",
+              "RelativeDocumentMoniker": "WebSite7\\Home.aspx.cs",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Home.aspx.cs",
+              "RelativeToolTip": "WebSite7\\Home.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:42:04.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Site.Master",
+              "RelativeDocumentMoniker": "WebSite7\\Site.Master",
+              "ToolTip": "C:\\Users\\hp\\Downloads\\WebSite7\\WebSite7\\WebSite7\\Site.Master",
+              "RelativeToolTip": "WebSite7\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-04-14T16:29:06.155Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

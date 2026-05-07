@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/aspnet/SiteMap-File-1.0" >
+	<siteMapNode url="Home.aspx" title="Home" description="Main Page">
+		<siteMapNode url="CreateAccount.aspx" title="Create Account" />
+		<siteMapNode url="Login.aspx" title="Login" />
+		
+		<siteMapNode url="Order.aspx" title="Order Cake" description="Place your order" />
+		<siteMapNode url="Payment.aspx" title="Payment" description="Complete payment" />
+		<siteMapNode url="Invoice.aspx" title="My Invoice" description="View bill details" />
+		<siteMapNode url="Feedback.aspx" title="Feedback" description="Rate our service" />
+
+		
+	</siteMapNode>
+</siteMap>
